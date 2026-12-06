@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Banner / Logo Area -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:1E1B4B,50:4338CA,100:6366F1&text=Kaman%20UBYO%20Rehber&reversal=false&animation=fadeIn&fontAlign=50&desc=Teknik%20SEO%20%7C%20Semantik%20HTML5%20%26%20CSS3%20%7C%20Performans%20Odakl%C4%B1%20Web%20Projesi&fontAlignY=38&descAlignY=58&fontColor=ffffff&fontSize=72" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:1E1B4B,50:4338CA,100:6366F1&text=Kaman%20UBYO%20Rehber&reversal=false&animation=fadeIn&fontAlign=50&desc=Teknik%20SEO%20%7C%20Semantik%20HTML5%20ve%20CSS3%20%7C%20Performans%20Odakl%C4%B1%20Web%20Projesi&fontAlignY=38&descAlignY=58&fontColor=ffffff&fontSize=72" width="100%"/>
 
 <!-- Badges -->
 <p>
